@@ -1,5 +1,6 @@
 [README-updated.md](https://github.com/user-attachments/files/36182635/README-updated.md)
 # Naomi Luna-Tinga
+born nyc 1997
 
 ### Data Professional & Interdisciplinary Researcher
 
