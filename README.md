@@ -60,7 +60,7 @@ Analyzed economic, real estate, and financial market data for the Lower Manhatta
 **Hunter College, CUNY**  
 *Undergraduate Researcher · 2019*
 
-Conducted undergraduate economic, spatial statistics, and  public policy research on poverty, income inequality, and labor markets, examining the socioeconomic conditions that shape economic opportunity and disparities in income and employment.
+Conducted socioeconomic, spatial statistics, and  public policy research on poverty, income inequality, and labor markets, examining the socioeconomic conditions that shape economic opportunity and disparities in income and employment.
 
 ---
 
