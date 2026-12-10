@@ -11,6 +11,11 @@ Professionally, I've worked in data for 7+ years applying data engineering and d
 
 **Currently focused on:**
 
+- **AI, labor & public-interest technology:** currently developing
+  [Workers Hotline Bling](https://github.com/n9omi/workers-hotline-bling), an open-source civic research project examining how AI adoption
+  and its energy infrastructure reshape work, working conditions, and communities through worker testimony, labor statistics,
+  and legislative monitoring.
+
 - **Commodity market regimes & risk:** modeling volatility, tail risk, regime shifts, strategy robustness, and model failure across energy and broader commodity markets through [regime-risk-and-model-validation](https://github.com/n9omi/regime-risk-and-model-validation), [climate-shock-energy-risk](https://github.com/n9omi/climate-shock-energy-risk), and [risk-cc-market-toolkit](https://github.com/n9omi/risk-cc-market-toolkit).
 
 - **Geospatial, network & physical-supply intelligence:** combining GIS, spatial analysis, machine learning, Earth-observation data, and network methods to study commodity production, infrastructure, trade dependencies, supply-chain concentration, and disruption through [GIS-ML-Commodities-Network](https://github.com/n9omi/GIS-ML-Commodities-Network) and [commodity-geospatial-atlas](https://github.com/n9omi/commodity-geospatial-atlas).
@@ -46,6 +51,14 @@ Python · R · PyTorch · NumPy / SciPy-style numerical workflows · HTML / Java
 
 ## Projects
 
+### AI, Labor & Public-Interest Technology
+
+- **[workers-hotline-bling](https://github.com/n9omi/workers-hotline-bling)**
+  · *Active Development* · *HTML / JavaScript / Google Forms* —
+  An open-source civic research platform investigating the political economy of AI, labor, and energy infrastructure. The project
+  brings together worker and community testimony, labor statistics, and legislative developments to document the socioeconomic
+  consequences of technological change, with an emphasis on worker agency, data privacy, and public accountability.
+
 ### Market, Climate & Geopolitical Risk
 
 - **[regime-risk-and-model-validation](https://github.com/n9omi/regime-risk-and-model-validation)** · *Python* — Energy market-risk and model-validation suite for WTI, Brent, and Henry Hub, covering regime detection, volatility forecasting, VaR/ES backtesting, and commodity-factor robustness tests. Core estimators and validation statistics are implemented from scratch.  
@@ -80,6 +93,7 @@ Python · R · PyTorch · NumPy / SciPy-style numerical workflows · HTML / Java
 
 - **[quant-paper-reading-assistant](https://github.com/n9omi/quant-paper-reading-assistant)** · *HTML / JavaScript* — Research interface for decomposing quantitative papers into equations, concepts, methodological pipelines, and staged replication plans.  
   [Live app →](https://n9omi.github.io/quant-paper-reading-assistant/)
+
 ---
 
 ## Other Work
@@ -113,7 +127,6 @@ Built at the Social Science Research Council — Measure of America:
 
 - 📧 &nbsp; ngtinga@gmail.com
 - 💼 &nbsp; [linkedin.com/in/naomitinga](https://www.linkedin.com/in/naomitinga)
-- 🐙 &nbsp; [github.com/n9omi](https://github.com/n9omi)
 
 ___
 
