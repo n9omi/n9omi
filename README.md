@@ -1,5 +1,5 @@
 [README-updated.md](https://github.com/user-attachments/files/36182635/README-updated.md)
-# Naomi Tinga
+# Naomi Luna-Tinga
 
 ### Data Professional & Interdisciplinary Researcher
 
