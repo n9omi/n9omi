@@ -1,106 +1,98 @@
-[README-2(2).md](https://github.com/user-attachments/files/33359802/README-2.2.md)
+[README-updated.md](https://github.com/user-attachments/files/36182635/README-updated.md)
 # Naomi Tinga
 
-### Data Professional and Graduate Student
+### Data Professional & Interdisciplinary Researcher
 
-My work explores probabilistic and statistical modeling, geospatial and remote-sensing methods, conceptual and exploratory frameworks to study **commodities, global markets, environmental risk, data/AI infrastructure, civics, labor economics, and geopolitical dynamics**. I am particularly interested in combining Earth-observation, geospatial, demographic, socioeconomic, and market data to estimate latent system states, identify regime changes, quantify risk/uncertainty, and study how shocks propagate through commodities markets, supply chains, and the global economy. I complement these quantitative methods with behavioral, game-theoretic, network analysis, social and critical theory, and other qualitative frameworks.
+My work bridges **quantitative modeling and qualitative inquiry** to study how economic systems, physical resources, technological change, and political power shape societies. I draw on applied mathematics, statistics, economics, and geospatial science alongside ethnography, digital humanities, and critical theory.
 
-More broadly, I study how environmental, socioeconomic, and geopolitical systems interact across time and networks; how those relationships can be measured through probability theory, stochastic processes, complex dynamical systems, spatial and network models, time-series methods, optimization, and ML/statistical learning; and how data infrastructure and computational tools can be developed to forecast outcomes, evaluate risk, and translate empirical and qualitative findings into realized insights and implications across societies at large.
-
-Professionally, I've worked in data for 7+ years applying data engineering and data science methods in compliance-heavy industries — energy, healthcare, real estate and infrastructure, public sector, and socioeconomic and policy research — spanning data sourcing, pipeline development, data governance, forecasting, ethnography, demography, geospatial and statistical modeling, owning data products end to end, turning structured and unstructured data into statistical and qualitative insights delivered as compliance analytics, data products, tools, and reports for decision makers and stakeholders.
-
-**Currently focused on:**
-
-- **AI, labor & public-interest technology:** currently developing
-  [Workers Hotline Bling](https://github.com/n9omi/workers-hotline-bling), an open-source civic research project examining how AI adoption
-  and its energy infrastructure reshape work, working conditions, and communities through worker testimony, labor statistics,
-  and legislative monitoring.
-
-- **Commodity market regimes & risk:** modeling volatility, tail risk, regime shifts, strategy robustness, and model failure across energy and broader commodity markets through [regime-risk-and-model-validation](https://github.com/n9omi/regime-risk-and-model-validation), [climate-shock-energy-risk](https://github.com/n9omi/climate-shock-energy-risk), and [risk-cc-market-toolkit](https://github.com/n9omi/risk-cc-market-toolkit).
-
-- **Geospatial, network & physical-supply intelligence:** combining GIS, spatial analysis, machine learning, Earth-observation data, and network methods to study commodity production, infrastructure, trade dependencies, supply-chain concentration, and disruption through [GIS-ML-Commodities-Network](https://github.com/n9omi/GIS-ML-Commodities-Network) and [commodity-geospatial-atlas](https://github.com/n9omi/commodity-geospatial-atlas).
-
-- **Geopolitical & geoeconomic intelligence:** studying how conflict, sanctions, trade policy, political instability, and cross-border disruptions propagate through commodity flows, supply chains, energy markets, and financial conditions through [geopol-risk-monitor](https://github.com/n9omi/geopol-risk-monitor).
-
-- **Climate-shock transmission:** measuring how hurricanes, winter storms, floods, and other physical hazards transmit into commodity prices, volatility, infrastructure exposure, and portfolio risk through [climate-shock-energy-risk](https://github.com/n9omi/climate-shock-energy-risk).
-
-- **Commodity ML & decision models:** testing deep learning, reinforcement learning, and statistical-learning methods against classical econometric and stochastic benchmarks through [commodity-deep-learning-lab](https://github.com/n9omi/commodity-deep-learning-lab) and [commodity-ml-dashboard](https://github.com/n9omi/commodity-ml-dashboard).
-
-- **Quantitative research infrastructure:** building reproducible systems for data ingestion, feature engineering, backtesting, model validation, research replication, and reporting through [commodity-research-utils](https://github.com/n9omi/commodity-research-utils), [commodity-repo-template](https://github.com/n9omi/commodity-repo-template), and [quant-paper-reading-assistant](https://github.com/n9omi/quant-paper-reading-assistant).
+I have 7+ years of experience in data analytics, research engineering, and data governance, including five years supporting NYC government division of energy management. I am pursuing graduate studies in Economics (Spring 2027) and Applied Mathematics & Statistics (Spring 2028) at Hunter College (CUNY.
 
 ---
 
-## Methods & Tools
+## Professional Experience
 
-**Time Series, Risk & Econometrics:**  
-Markov-switching / hidden-state models · EWMA · GARCH-t · HAR-RV · volatility forecast comparison · VaR / Expected Shortfall · historical & filtered historical simulation · stress testing · event studies · placebo testing · Monte Carlo simulation · CVA / counterparty exposure · time-series and cross-sectional momentum · value factors
+### NYC Government — Energy, Infrastructure & Climate Policy
+**NYC Department of Citywide Administrative Services (DCAS), Division of Energy Management / CUNY Institute for Urban Systems, Building Performance Lab**  
+*Data Analyst / Associate Analyst · August 2021–Present*
 
-**Model Validation & Statistical Learning:**  
-Kupiec and Christoffersen coverage tests · Basel traffic-light testing · ES backtesting · QLIKE and Diebold–Mariano tests · purged walk-forward and combinatorial purged cross-validation · probability of backtest overfitting · probabilistic / deflated Sharpe ratios · Newey–West inference · simulation-based parameter recovery · no-look-ahead testing · ablation studies
+Energy and building-performance analytics, data governance, and regulatory reporting for a municipal portfolio spanning thousands of assets and dozens of City agencies.
 
-**Machine Learning & Deep Learning:**  
-Lasso · Ridge · Elastic Net · XGBoost · random forests · hidden Markov models · LSTM · GRU · Temporal Fusion Transformer · U-Net · Double DQN · classical-vs-ML benchmark design · model cards and experiment tracking
+- **Energy and GHG forecasting:** Model portfolio energy consumption, demand, utility expenditure, and greenhouse-gas emissions; evaluate decarbonization scenarios involving capital investments, building electrification, fleet changes, and renewable energy. Validate projections against NYC Office of Management and Budget models.
+- **Climate risk and infrastructure planning:** Use GIS and spatial analysis to assess flood exposure, electric grid constraints, building performance, and project costs to inform capital investment and energy project prioritization.
+- **Utility analytics and data engineering:** Manage property, meter, and utility data; automate meter allocation, parcel matching, cross-agency reconciliation, and engineering-audit data extraction using Python, R, SQL, and GIS workflows. Develop dashboards and scenario tools for energy savings, costs, and operational performance.
+- **Climate mandate compliance and data governance:** Support Executive Order 89, Local Laws 33/95, 84 and 97, ENERGY STAR Portfolio Manager benchmarking, and federal reporting. Coordinate data requirements and reporting with City agencies and translate technical findings for policymakers and operational stakeholders.
 
-**Geospatial & Earth Observation:**  
-Sentinel-1/2 change detection · MODIS crop-condition monitoring · USGS 3DEP lidar stockpile estimation · kriging / spatial interpolation · LISA hotspot analysis · spatial validation · commodity supply mapping across drilling, mining, stockpiles and agriculture
+### NYU Langone Health — Clinical Informatics & NLP
+**NYU Grossman School of Medicine / Perlmutter Cancer Center**  
+*Research Data Associate · April–August 2021*
 
-**Research Engineering & Tools:**  
-Python · R · PyTorch · NumPy / SciPy-style numerical workflows · HTML / JavaScript · SQL / PostgreSQL · QGIS / ArcGIS · Google Earth Engine · Git / GitHub Pages · EIA / FRED / World Bank commodity data · reusable Python packages · automated reports and dashboards
+Founding team member of the Perlmutter Cancer Center Data Hub. Collaborated with clinicians to develop research informatics and self-service data tools for clinical-trial candidate screening and cohort construction, including natural language processing (NLP), text classification, and clinical data harmonization. Supported lung cancer screening, Epic data querying, HIPAA-compliant data handling, and Institutional Review Board (IRB) submissions.
+
+### Social Science Research Council (SSRC) — Demography & Spatial Statistics
+**Measure of America**  
+*Data Consultant / Research Intern · October 2019–September 2020*
+
+Worked with the chief statistician on U.S. Census and American Community Survey (ACS) estimates, spatial statistics, demographic indicators, and literature reviews for research on youth disconnection and human development. Developed reproducible R workflows for socioeconomic, education, health, poverty, and climate-risk indicators; contributed to national and state-level reports and public-facing civic mapping platforms, and presented data tools to nonprofit, government, and policy practitioners.
+
+### Alliance for Downtown New York — Urban Economics & Real Estate
+*Data Fellow · February 2020–January 2021*
+
+Analyzed economic, real estate, and financial market data for the Lower Manhattan Business Improvement District, producing reports and visualizations and communicating findings to stakeholders to support business development and investment decisions.
+
+### Roosevelt House Public Policy Institute — Poverty, Income Inequality & Labor Markets
+**Hunter College, CUNY**  
+*Undergraduate Researcher · 2019*
+
+Conducted undergraduate economic and public policy research on poverty, income inequality, and labor markets, examining the socioeconomic conditions that shape economic opportunity and disparities in income and employment.
 
 ---
 
-## Projects
+## Current Research
+
+### M.A. Economics Thesis — Hunter College, CUNY
+
+**Geopolitical Risk, Volatility Regimes, and Extreme Risk Across Commodity Markets** — *Working title · Research in progress*
+
+My thesis examines how geopolitical risk, measured using the Geopolitical Risk (GPR) Index, relates to volatility, latent market regimes, and tail risk across energy, metals, and agricultural commodity futures, focusing on WTI crude oil, copper, and soybeans. The research uses time-series econometrics, regime-switching volatility models, and risk forecasting to investigate whether geopolitical risk adds predictive information beyond physical fundamentals and conventional market indicators.
+
+**Advisor:** Prof. Terence D. Agbeyegbe  
+**Readers:** Prof. Indranil SenGupta and Prof. Olympia Hadjiliadis  
+**Target publication:** *International Journal of Financial Studies* (MDPI), special issue [Commodity Markets and Financial Risk: Empirical Perspectives](https://www.mdpi.com/journal/ijfs/special_issues/89WJM62V6U) — planned submission, March 2027; subject to peer review and acceptance.
 
 ### AI, Labor & Public-Interest Technology
 
-- **[workers-hotline-bling](https://github.com/n9omi/workers-hotline-bling)**
-  · *Active Development* · *HTML / JavaScript / Google Forms* —
-  An open-source civic research platform investigating the political economy of AI, labor, and energy infrastructure. The project
-  brings together worker and community testimony, labor statistics, and legislative developments to document the socioeconomic
-  consequences of technological change, with an emphasis on worker agency, data privacy, and public accountability.
-
-### Market, Climate & Geopolitical Risk
-
-- **[regime-risk-and-model-validation](https://github.com/n9omi/regime-risk-and-model-validation)** · *Python* — Energy market-risk and model-validation suite for WTI, Brent, and Henry Hub, covering regime detection, volatility forecasting, VaR/ES backtesting, and commodity-factor robustness tests. Core estimators and validation statistics are implemented from scratch.  
-  [Dashboard →](https://n9omi.github.io/regime-risk-and-model-validation/) · [Risk report →](https://github.com/n9omi/regime-risk-and-model-validation/blob/main/reports/regime_risk_summary.pdf) · [Factor report →](https://github.com/n9omi/regime-risk-and-model-validation/blob/main/reports/factor_validation_summary.pdf)
-
-- **[climate-shock-energy-risk](https://github.com/n9omi/climate-shock-energy-risk)** · *Python* — Event-study and stress-testing framework linking Gulf hurricanes and U.S. winter storms to oil and gas prices, volatility regimes, VaR breaches, and portfolio losses.  
-  [Dashboard →](https://n9omi.github.io/climate-shock-energy-risk/) · [Report →](https://github.com/n9omi/climate-shock-energy-risk/blob/main/reports/climate_shock_energy_risk_report.pdf)
-
-- **[geopol-risk-monitor](https://github.com/n9omi/geopol-risk-monitor)** — Geopolitical and geoeconomic monitoring system connecting conflict, sanctions, trade policy, political instability, and cross-border disruptions to commodity, supply-chain, and market risk.
-
-- **[risk-cc-market-toolkit](https://github.com/n9omi/risk-cc-market-toolkit)** · *R* — Market- and counterparty-risk toolkit covering VaR/ES, stress loss, risk attribution, derivatives exposure, collateral, CVA, wrong-way risk, and regulatory capital.  
-  [Market-risk report →](https://github.com/n9omi/risk-cc-market-toolkit/blob/main/reports/market_risk_summary.pdf) · [CCR report →](https://github.com/n9omi/risk-cc-market-toolkit/blob/main/reports/ccr_summary.pdf)
-
-### Geospatial, Network & Physical-Supply Intelligence
-
-- **[GIS-ML-Commodities-Network](https://github.com/n9omi/GIS-ML-Commodities-Network)** — Integrated GIS, machine-learning, and network-analysis research for studying commodity production, infrastructure, trade relationships, supply-chain concentration, and disruption exposure.
-
-- **[commodity-geospatial-atlas](https://github.com/n9omi/commodity-geospatial-atlas)** · *Python* — Earth-observation atlas for extracting physical commodity-supply signals from Sentinel imagery, lidar, and crop-condition data across drilling, mining, coal stockpiles, and agriculture.  
-  [Atlas →](https://n9omi.github.io/commodity-geospatial-atlas/) · [Report →](https://github.com/n9omi/commodity-geospatial-atlas/blob/main/reports/geospatial_atlas_report.pdf)
-
-### Commodity ML & Decision Models
-
-- **[commodity-deep-learning-lab](https://github.com/n9omi/commodity-deep-learning-lab)** · *Python / PyTorch* — Benchmark laboratory comparing deep-learning and reinforcement-learning models against classical statistical methods for energy volatility, satellite-image classification, and gas-storage decisions.  
-  [Dashboard →](https://n9omi.github.io/commodity-deep-learning-lab/) · [Report →](https://github.com/n9omi/commodity-deep-learning-lab/blob/main/reports/deep_learning_lab_report.pdf) · [Model cards →](https://github.com/n9omi/commodity-deep-learning-lab/tree/main/model_cards)
-
-- **[commodity-ml-dashboard](https://github.com/n9omi/commodity-ml-dashboard)** · *HTML / JavaScript* — Interactive commodity-ML environment demonstrating regularization, XGBoost, hidden-state regime detection, and backtesting with interpretable examples.  
-  [Live demo →](https://n9omi.github.io/commodity-ml-dashboard/)
-
-### Quantitative Research Infrastructure
-
-- **[commodity-research-utils](https://github.com/n9omi/commodity-research-utils)** · *Python* — Shared research library for commodity-data ingestion, validation, purged walk-forward splits, and standardized outputs. Paired with **[commodity-repo-template](https://github.com/n9omi/commodity-repo-template)** for reproducible ingest → features → model → validate → report workflows.
-
-- **[quant-paper-reading-assistant](https://github.com/n9omi/quant-paper-reading-assistant)** · *HTML / JavaScript* — Research interface for decomposing quantitative papers into equations, concepts, methodological pipelines, and staged replication plans.  
-  [Live app →](https://n9omi.github.io/quant-paper-reading-assistant/)
+**[Workers Hotline Bling](https://github.com/n9omi/workers-hotline-bling)** — *Active development.* An open-source civic research project examining the political economy of AI, labor, and energy infrastructure through worker and community testimony, labor statistics, and legislative monitoring, with an emphasis on worker agency, data privacy, and public accountability.
 
 ---
 
-## Other Work
+## Quantitative Research & Computational Projects
 
-### Academic
+**Commodity markets, econometrics & risk** — Volatility, latent regimes, tail risk, climate-shock transmission, counterparty exposure, and model validation.  
+[Regime Risk & Model Validation](https://github.com/n9omi/regime-risk-and-model-validation) · [Climate Shock & Energy Risk](https://github.com/n9omi/climate-shock-energy-risk) · [Market & Counterparty Risk Toolkit](https://github.com/n9omi/risk-cc-market-toolkit)
 
-- **"Crisis as Infrastructure"** — Co-authored chapter in *[Routledge Handbook]*, with Esparza & Tinga. Analyzes necropolitics and European border governance through a structural lens. *(Routledge)*
+**Geospatial, network & geopolitical intelligence** — Earth observation, physical commodity supply, infrastructure, trade networks, sanctions, conflict, and disruption exposure.  
+[GIS & ML Commodities Network](https://github.com/n9omi/GIS-ML-Commodities-Network) · [Commodity Geospatial Atlas](https://github.com/n9omi/commodity-geospatial-atlas) · [Geopolitical Risk Monitor](https://github.com/n9omi/geopol-risk-monitor)
+
+**Machine learning & decision science** — Benchmarking statistical learning, deep learning, and reinforcement learning against classical econometric and stochastic methods.  
+[Commodity Deep Learning Lab](https://github.com/n9omi/commodity-deep-learning-lab) · [Commodity ML Dashboard](https://github.com/n9omi/commodity-ml-dashboard)
+
+**Research engineering & reproducibility** — Data ingestion, feature engineering, backtesting, validation, and computational research replication.  
+[Commodity Research Utilities](https://github.com/n9omi/commodity-research-utils) · [Research Repository Template](https://github.com/n9omi/commodity-repo-template) · [Quantitative Paper Reading Assistant](https://github.com/n9omi/quant-paper-reading-assistant)
+
+**Interactive outputs:** [Regime Risk](https://n9omi.github.io/regime-risk-and-model-validation/) · [Climate Risk](https://n9omi.github.io/climate-shock-energy-risk/) · [Geospatial Atlas](https://n9omi.github.io/commodity-geospatial-atlas/) · [Deep Learning Lab](https://n9omi.github.io/commodity-deep-learning-lab/) · [ML Dashboard](https://n9omi.github.io/commodity-ml-dashboard/) · [Paper Reading Assistant](https://n9omi.github.io/quant-paper-reading-assistant/)
+
+---
+
+## Qualitative Research & Digital Scholarship
+
+My qualitative research examines migration, historical memory, border governance, labor, and the political economy of power through ethnographic, historical, and critical approaches.
+
+- **[Sacred Memories in Tangier](https://sacredmemoriestanger.com)** — Collaborative ethnographic and digital humanities research with Dr. Marcia Esparza, exploring migration, memory, and critical border studies in Morocco. Contributed to the project's digital research platform and archive. Sponsored by John Jay College of Criminal Justice (CUNY).
+- **Crisis as Infrastructure: Necropolitics, Border Governance, and the Political Economy of Migrant Death in Europe** — Co-authored chapter with Marcia Esparza, forthcoming in the *Routledge Handbook of Necropolitics*.
+
+---
+
+## Mixed-Methods Research & Selected Work
 
 ### Data Journalism
 
@@ -120,6 +112,19 @@ Built at the Social Science Research Council — Measure of America:
 - [data2go.nyc](https://data2go.nyc) — neighborhood well-being mapping platform *(featured at the Museum of the City of New York)*
 - [data2gohealth.nyc](https://data2gohealth.nyc) — health-focused companion mapping tool
 - [ourhome.nyc](https://ourhome.nyc) — housing and community data tool
+
+---
+
+## Methods & Technical Expertise
+
+| Domain | Methods & tools |
+| --- | --- |
+| Statistical modeling & econometrics | Time series, hidden-state and Markov-switching models, GARCH, HAR-RV, Monte Carlo, event studies, regularization, demographic estimation |
+| Quantitative risk & model validation | VaR/ES, stress testing, CVA, factor models, coverage tests, forecast evaluation, purged cross-validation, backtest robustness |
+| Machine learning & optimization | XGBoost, random forests, LSTM/GRU, Temporal Fusion Transformer, U-Net, Double DQN, NLP and text classification, benchmark design |
+| Geospatial & Earth observation | Sentinel-1/2, MODIS, lidar, kriging, spatial validation, LISA, network analysis |
+| Research engineering & data governance | Python, R, PyTorch, SQL/PostgreSQL, QGIS/ArcGIS, Google Earth Engine, HTML/JavaScript, Git, reproducible pipelines and dashboards |
+| Socioeconomic & qualitative research | Census/ACS analysis, demography, ethnography, policy analysis, political economy, critical theory |
 
 ---
 
