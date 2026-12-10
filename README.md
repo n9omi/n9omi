@@ -87,7 +87,7 @@ Conducted undergraduate economic, spatial statistics, and  public policy researc
 My qualitative research examines migration, historical memory, border governance, labor, and the political economy of power through ethnographic, historical, and critical approaches.
 
 - **[Sacred Memories in Tangier](https://sacredmemoriestanger.com)** — Collaborative ethnographic and digital humanities research with Dr. Marcia Esparza, exploring migration, memory, and critical border studies in Morocco. Contributed to the project's digital research platform and archive. Sponsored by John Jay College of Criminal Justice (CUNY).
-- **Crisis as Infrastructure: Necropolitics, Border Governance, and the Political Economy of Migrant Death in Europe** — Co-authored chapter with Marcia Esparza, forthcoming in the *Routledge Handbook of Necropolitics*.
+- **Crisis as Infrastructure: Necropolitics, Border Governance, and the Political Economy of Migrant Death in The Mediterranean** — Co-authored chapter with Marcia Esparza, forthcoming in the *Routledge Handbook of Necropolitics*.
 
 ---
 
