@@ -51,12 +51,11 @@ Conducted undergraduate economic and public policy research on poverty, income i
 
 ### M.A. Economics Thesis — Hunter College, CUNY
 
-**Geopolitical Risk, Volatility Regimes, and Extreme Risk Across Commodity Markets** — *Working title · Research in progress*
+**Geopolitical Risk and Volatility Regimes across Commodity Markets** — *Working title · Research in progress · Expected Spring 2027 *
 
 My thesis examines how geopolitical risk, measured using the Geopolitical Risk (GPR) Index, relates to volatility, latent market regimes, and tail risk across energy, metals, and agricultural commodity futures, focusing on WTI crude oil, copper, and soybeans. The research uses time-series econometrics, regime-switching volatility models, and risk forecasting to investigate whether geopolitical risk adds predictive information beyond physical fundamentals and conventional market indicators.
 
-**Advisor:** Prof. Terence D. Agbeyegbe
-**Target publication:** *International Journal of Financial Studies* (MDPI), special issue [Commodity Markets and Financial Risk: Empirical Perspectives](https://www.mdpi.com/journal/ijfs/special_issues/89WJM62V6U) — planned submission, March 2027; subject to peer review and acceptance.
+**Target publication:** *International Journal of Financial Studies* (MDPI), special issue [Commodity Markets and Financial Risk: Empirical Perspectives](https://www.mdpi.com/journal/ijfs/special_issues/89WJM62V6U) — March 2027; subject to peer review and acceptance.
 
 ### AI, Labor & Public-Interest Technology
 
