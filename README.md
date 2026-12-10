@@ -9,6 +9,22 @@ I have 7+ years of experience in data analytics, research engineering, and data 
 
 ---
 
+## Current Research
+
+### M.A. Economics Thesis — Hunter College, CUNY
+
+**Geopolitical Risk and Volatility Regimes across Commodity Markets** — *Working title · Research in progress · Expected Spring 2027 *
+
+My thesis examines how geopolitical risk, measured using the Geopolitical Risk (GPR) Index, relates to volatility, latent market regimes, and tail risk across energy, metals, and agricultural commodity futures, focusing on WTI crude oil, copper, and soybeans. The research uses time-series econometrics, regime-switching volatility models, and risk forecasting to investigate whether geopolitical risk adds predictive information beyond physical fundamentals and conventional market indicators.
+
+**Target publication:** *International Journal of Financial Studies* (MDPI), special issue [Commodity Markets and Financial Risk: Empirical Perspectives](https://www.mdpi.com/journal/ijfs/special_issues/89WJM62V6U) — March 2027; subject to peer review and acceptance.
+
+### AI, Labor & Public-Interest Technology
+
+**[Workers Hotline Bling](https://github.com/n9omi/workers-hotline-bling)** — *Active development.* An open-source civic research project examining the political economy of AI, labor, and energy infrastructure through worker and community testimony, labor statistics, and legislative monitoring, with an emphasis on worker agency, data privacy, and public accountability.
+
+---
+
 ## Professional Experience
 
 ### NYC Government — Energy, Infrastructure & Climate Policy
@@ -43,23 +59,7 @@ Analyzed economic, real estate, and financial market data for the Lower Manhatta
 **Hunter College, CUNY**  
 *Undergraduate Researcher · 2019*
 
-Conducted undergraduate economic and public policy research on poverty, income inequality, and labor markets, examining the socioeconomic conditions that shape economic opportunity and disparities in income and employment.
-
----
-
-## Current Research
-
-### M.A. Economics Thesis — Hunter College, CUNY
-
-**Geopolitical Risk and Volatility Regimes across Commodity Markets** — *Working title · Research in progress · Expected Spring 2027 *
-
-My thesis examines how geopolitical risk, measured using the Geopolitical Risk (GPR) Index, relates to volatility, latent market regimes, and tail risk across energy, metals, and agricultural commodity futures, focusing on WTI crude oil, copper, and soybeans. The research uses time-series econometrics, regime-switching volatility models, and risk forecasting to investigate whether geopolitical risk adds predictive information beyond physical fundamentals and conventional market indicators.
-
-**Target publication:** *International Journal of Financial Studies* (MDPI), special issue [Commodity Markets and Financial Risk: Empirical Perspectives](https://www.mdpi.com/journal/ijfs/special_issues/89WJM62V6U) — March 2027; subject to peer review and acceptance.
-
-### AI, Labor & Public-Interest Technology
-
-**[Workers Hotline Bling](https://github.com/n9omi/workers-hotline-bling)** — *Active development.* An open-source civic research project examining the political economy of AI, labor, and energy infrastructure through worker and community testimony, labor statistics, and legislative monitoring, with an emphasis on worker agency, data privacy, and public accountability.
+Conducted undergraduate economic, spatial statistics, and  public policy research on poverty, income inequality, and labor markets, examining the socioeconomic conditions that shape economic opportunity and disparities in income and employment.
 
 ---
 
