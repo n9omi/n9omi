@@ -4,7 +4,7 @@ born nyc 1997
 
 ### Data Professional & Interdisciplinary Researcher
 
-My work bridges **quantitative modeling and qualitative inquiry** to study how economic systems, physical resources, technological change, and political power shape societies. I draw on applied mathematics, statistics, economics, and geospatial science alongside ethnography, digital humanities, and critical theory. I care deeply about humanity and our future.
+My work bridges **quantitative modeling and qualitative inquiry** to study how economic systems, physical resources, technological change, and political power shape societies. I draw on applied mathematics, statistics, economics, and geospatial science alongside ethnography, sociology, digital humanities, and critical theory. I care deeply about humanity and our future.
 
 I have 7+ years of experience in data analytics, research engineering, and data governance, including five years supporting NYC government division of energy management. I am pursuing graduate studies in Economics (Spring 2027) and Applied Mathematics & Statistics (Spring 2028) at Hunter College (CUNY).
 
