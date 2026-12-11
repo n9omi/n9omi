@@ -32,7 +32,7 @@ My thesis examines how geopolitical risk, measured using the Geopolitical Risk (
 **NYC Department of Citywide Administrative Services (DCAS), Division of Energy Management / CUNY Institute for Urban Systems, Building Performance Lab**  
 *Data Analyst / Associate Analyst · August 2021–Present*
 
-Energy and building-performance analytics, data governance, and regulatory reporting for a municipal portfolio spanning thousands of assets and dozens of City agencies.
+Energy and building-performance analytics, data governance, and regulatory reporting for a municipal portfolio spanning thousands of assets and 40+ Citywide and State Agencies.
 
 - **Energy and GHG forecasting:** Model portfolio energy consumption, demand, utility expenditure, and greenhouse-gas emissions; evaluate decarbonization scenarios involving capital investments, building electrification, fleet changes, and renewable energy. Validate projections against NYC Office of Management and Budget models.
 - **Climate risk and infrastructure planning:** Use GIS and spatial analysis to assess flood exposure, electric grid constraints, building performance, and project costs to inform capital investment and energy project prioritization.
