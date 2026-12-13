@@ -2,7 +2,7 @@
 # Naomi Luna-Tinga 
 born nyc 1997
 
-#### Website: n9omi.github.io
+### Website: n9omi.github.io(n9omi.github.io)
 
 ### Data Professional & Interdisciplinary Researcher
 
